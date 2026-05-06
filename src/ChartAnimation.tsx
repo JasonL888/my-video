@@ -12,7 +12,7 @@ const DATA = [
   { month: "SEP", value: 0.76 },
 ];
 
-export const MyComposition = () => {
+export const ChartAnimation = () => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
 
